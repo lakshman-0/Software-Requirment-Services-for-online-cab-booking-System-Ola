@@ -1,0 +1,2 @@
+# Software-Requirment-Services-for-online-cab-booking-System-Ola
+Online Cab Booking System (Ola App) — Software Requirements Specification for a ride-booking platform covering customer, driver, and admin workflows: registration, cab search &amp; booking, live tracking, payments, ratings, and trip reports. Includes functional/non-functional requirements, data flow, use case diagram, and test cases.
