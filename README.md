@@ -2,7 +2,7 @@
 
 ## Online Cab Booking System (Ola App)
 
-Prepared By: [Your Name]
+Prepared By: [G Sai Lakshman Naidu]
 
 ## 1. Introduction
 
